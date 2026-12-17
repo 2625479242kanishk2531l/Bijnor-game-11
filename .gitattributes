@@ -1,0 +1,3 @@
+# Assets ko text samajhkar kabhi convert na kare
+app/src/main/assets/** -text
+app/src/main/assets/** binary
